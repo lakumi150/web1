@@ -1,0 +1,4 @@
+Welcome to AJAX Programming!
+This is an example of loading a text file using AJAX.
+AJAX stands for Asynchronous JavaScript and XML.
+http://127.0.0.1:5500/program10/index.html
